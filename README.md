@@ -17,6 +17,8 @@ As of January 2026, spawner time series coming from NuSEDS are processed in our 
 - any records of `45151` for 1994 or earlier get changed to `45153` (TATSATUA RIVER river-type sockeye)
 - one record with `45165` change to `45164` (NAHLIN Chinook)
 
+- **Note that effort for canyon Island fish wheel has changed over time and should be accounted for when compiling spawner survey data**
+
 
 ## Files
 
